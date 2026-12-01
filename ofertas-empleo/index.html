@@ -212,7 +212,7 @@ footer{margin-top:40px;color:var(--muted);font-size:12px}
 <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js"></script>
 <script>
 /* ===================== DATOS (extraídos de Gmail) ===================== */
-const AS_OF = "2026-11-30";
+const AS_OF = "2026-12-01";
 const gm = id => `https://mail.google.com/mail/u/0/#all/${id}`;
 const li = q => `https://www.linkedin.com/jobs/search/?keywords=${encodeURIComponent(q)}&location=Espa%C3%B1a`;
 
@@ -300,6 +300,9 @@ const OFERTAS = [
   {id:"of-airbus-avtest", empresa:"Airbus Defence and Space", puesto:"Avionics & Mission – Integration Test Engineer (Lab/Rig)", tipo:"junior", areas:["Electrónica","Aeroespacial y Defensa"], fecha:"2026-11-28", lugar:"Getafe", fuente:"LinkedIn", thread:"1a2216bd0a14982a", prioridad:2, nota:"Revisa los años de experiencia pedidos.", req:["grado","ingles","test","digital","embedded","aero"]},
   {id:"of-airbus-eme", empresa:"Airbus Defence and Space", puesto:"EME Systems Engineering", tipo:"junior", areas:["Electrónica","Aeroespacial y Defensa"], fecha:"2026-11-29", lugar:"Getafe", fuente:"LinkedIn", thread:"1a226922c296ba5f", prioridad:1, nota:"Revisa los años de experiencia pedidos.", req:["grado","ingles","electrica","test","aero"]},
   {id:"of-airbus-xplorer-lta", empresa:"Airbus Defence and Space", puesto:"#XPLORER 2027 Materiel Services LTA", tipo:"beca", areas:["Aeroespacial y Defensa","Industrial"], fecha:"2026-11-28", lugar:"Getafe", fuente:"LinkedIn", thread:"1a2216bd0a14982a", prioridad:2, req:["grado","ingles","aero","equipo"]},
+  {id:"of-adi-fy27", empresa:"Analog Devices", puesto:"FY27 Engineering Intern – Hardware, Software & Systems", tipo:"beca", areas:["Electrónica","Software"], fecha:"2026-11-30", lugar:"Valencia", fuente:"LinkedIn", thread:"1a22c6fa0caefe32", prioridad:2, nota:"Fuera de la zona de Madrid.", req:["grado","ingles","analog","digital","embedded","pcb","test"]},
+  {id:"of-horse-pt", empresa:"Horse Powertrain", puesto:"Internship Beca Procesos de Electrónica de Powertrain", tipo:"beca", areas:["Electrónica","Industrial"], fecha:"2026-11-30", lugar:"Valladolid", fuente:"LinkedIn", thread:"1a22c6fa0caefe32", prioridad:2, nota:"Fuera de la zona de Madrid.", req:["grado","ingles","potencia","analog","test","lean"]},
+  {id:"of-aertec-sd", empresa:"AERTEC", puesto:"Prácticas en Sistemas & Defensa", tipo:"beca", areas:["Aeroespacial y Defensa","Electrónica"], fecha:"2026-11-30", lugar:"La Rinconada (Sevilla)", fuente:"LinkedIn", thread:"1a22bb886024f81a", prioridad:1, nota:"Fuera de la zona de Madrid.", req:["grado","ingles","aero","test","embedded","equipo"]},
 ];
 
 // Candidaturas enviadas. estado: pendiente | cancelada. Las rechazadas se eliminan (no se guardan).
