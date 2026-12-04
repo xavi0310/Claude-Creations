@@ -212,7 +212,7 @@ footer{margin-top:40px;color:var(--muted);font-size:12px}
 <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js"></script>
 <script>
 /* ===================== DATOS (extraídos de Gmail) ===================== */
-const AS_OF = "2026-12-01";
+const AS_OF = "2026-12-04";
 const gm = id => `https://mail.google.com/mail/u/0/#all/${id}`;
 const li = q => `https://www.linkedin.com/jobs/search/?keywords=${encodeURIComponent(q)}&location=Espa%C3%B1a`;
 
@@ -303,6 +303,14 @@ const OFERTAS = [
   {id:"of-adi-fy27", empresa:"Analog Devices", puesto:"FY27 Engineering Intern – Hardware, Software & Systems", tipo:"beca", areas:["Electrónica","Software"], fecha:"2026-11-30", lugar:"Valencia", fuente:"LinkedIn", thread:"1a22c6fa0caefe32", prioridad:2, nota:"Fuera de la zona de Madrid.", req:["grado","ingles","analog","digital","embedded","pcb","test"]},
   {id:"of-horse-pt", empresa:"Horse Powertrain", puesto:"Internship Beca Procesos de Electrónica de Powertrain", tipo:"beca", areas:["Electrónica","Industrial"], fecha:"2026-11-30", lugar:"Valladolid", fuente:"LinkedIn", thread:"1a22c6fa0caefe32", prioridad:2, nota:"Fuera de la zona de Madrid.", req:["grado","ingles","potencia","analog","test","lean"]},
   {id:"of-aertec-sd", empresa:"AERTEC", puesto:"Prácticas en Sistemas & Defensa", tipo:"beca", areas:["Aeroespacial y Defensa","Electrónica"], fecha:"2026-11-30", lugar:"La Rinconada (Sevilla)", fuente:"LinkedIn", thread:"1a22bb886024f81a", prioridad:1, nota:"Fuera de la zona de Madrid.", req:["grado","ingles","aero","test","embedded","equipo"]},
+  {id:"of-sener-jrhw-ad", empresa:"Sener", puesto:"Ingeniero/a Junior Hardware – Proyectos Aeroespacial & Defensa", tipo:"junior", areas:["Electrónica","Aeroespacial y Defensa"], fecha:"2026-12-03", lugar:"Tres Cantos", fuente:"LinkedIn", thread:"1a23b2b9b1586de5", prioridad:2, req:["grado","ingles","analog","digital","pcb","test","embedded","aero"]},
+  {id:"of-sener-pcbjr", empresa:"Sener", puesto:"Diseñador/a Junior Electrónico/a – Tarjetas de Circuito Impreso (PCBs)", tipo:"junior", areas:["Electrónica","Aeroespacial y Defensa"], fecha:"2026-12-02", lugar:"Tres Cantos", fuente:"LinkedIn", thread:"1a236053d2777158", prioridad:2, nota:"Diseño de PCB: encaja con KiCad y simulación de tu CV.", req:["grado","analog","digital","pcb","simul","test"]},
+  {id:"of-airbus-energystorage", empresa:"Airbus", puesto:"Systems Engineer for Energy Storage", tipo:"junior", areas:["Electrónica","Energía","Aeroespacial y Defensa"], fecha:"2026-12-02", lugar:"Getafe", fuente:"LinkedIn", thread:"1a236053d2777158", prioridad:2, nota:"Almacenamiento de energía: encaja con tu experiencia en BMS. Revisa los años de experiencia pedidos.", req:["grado","ingles","baterias","potencia","energia","test","aero"]},
+  {id:"of-airbus-fpga", empresa:"Airbus", puesto:"FPGA Development Engineer", tipo:"junior", areas:["Electrónica","Aeroespacial y Defensa"], fecha:"2026-12-03", lugar:"Madrid", fuente:"LinkedIn", thread:"1a23b2b9b1586de5", prioridad:1, nota:"Revisa los años de experiencia pedidos.", req:["grado","ingles","fpga","digital","test","aero"]},
+  {id:"of-iceye-haps", empresa:"ICEYE", puesto:"Engineering Intern – HAPS", tipo:"beca", areas:["Aeroespacial y Defensa","Electrónica"], fecha:"2026-12-03", lugar:"Valencia", fuente:"LinkedIn", thread:"1a23b2b9b1586de5", prioridad:1, nota:"Fuera de la zona de Madrid.", req:["grado","ingles","embedded","c","test","aero"]},
+  {id:"of-airbus-a330", empresa:"Airbus", puesto:"DISCOVER I 2027-2028 A330 Chief Engineer Office internship", tipo:"beca", areas:["Aeroespacial y Defensa"], fecha:"2026-12-03", lugar:"Getafe", fuente:"LinkedIn", thread:"1a23b2b9b1586de5", prioridad:2, req:["grado","ingles","aero","equipo","matlab"]},
+  {id:"of-airbus-a350s19", empresa:"Airbus", puesto:"#Discover I 2027-2028 Production Support A350 S19 Line 1 Internship", tipo:"beca", areas:["Industrial","Aeroespacial y Defensa"], fecha:"2026-12-02", lugar:"Getafe", fuente:"LinkedIn", thread:"1a236053d2777158", prioridad:1, req:["grado","ingles","calidad","lean","aero","equipo"]},
+  {id:"of-airbus-sysinst", empresa:"Airbus", puesto:"#Discover I 2027-2028 Systems Installation Intern", tipo:"beca", areas:["Aeroespacial y Defensa","Industrial"], fecha:"2026-12-02", lugar:"Getafe", fuente:"LinkedIn", thread:"1a236053d2777158", prioridad:2, req:["grado","ingles","electrica","eplan","aero","mecanica"]},
 ];
 
 // Candidaturas enviadas. estado: pendiente | cancelada. Las rechazadas se eliminan (no se guardan).
