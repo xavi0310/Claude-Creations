@@ -212,7 +212,7 @@ footer{margin-top:40px;color:var(--muted);font-size:12px}
 <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js"></script>
 <script>
 /* ===================== DATOS (extraídos de Gmail) ===================== */
-const AS_OF = "2026-12-04";
+const AS_OF = "2026-12-05";
 const gm = id => `https://mail.google.com/mail/u/0/#all/${id}`;
 const li = q => `https://www.linkedin.com/jobs/search/?keywords=${encodeURIComponent(q)}&location=Espa%C3%B1a`;
 
@@ -311,6 +311,12 @@ const OFERTAS = [
   {id:"of-airbus-a330", empresa:"Airbus", puesto:"DISCOVER I 2027-2028 A330 Chief Engineer Office internship", tipo:"beca", areas:["Aeroespacial y Defensa"], fecha:"2026-12-03", lugar:"Getafe", fuente:"LinkedIn", thread:"1a23b2b9b1586de5", prioridad:2, req:["grado","ingles","aero","equipo","matlab"]},
   {id:"of-airbus-a350s19", empresa:"Airbus", puesto:"#Discover I 2027-2028 Production Support A350 S19 Line 1 Internship", tipo:"beca", areas:["Industrial","Aeroespacial y Defensa"], fecha:"2026-12-02", lugar:"Getafe", fuente:"LinkedIn", thread:"1a236053d2777158", prioridad:1, req:["grado","ingles","calidad","lean","aero","equipo"]},
   {id:"of-airbus-sysinst", empresa:"Airbus", puesto:"#Discover I 2027-2028 Systems Installation Intern", tipo:"beca", areas:["Aeroespacial y Defensa","Industrial"], fecha:"2026-12-02", lugar:"Getafe", fuente:"LinkedIn", thread:"1a236053d2777158", prioridad:2, req:["grado","ingles","electrica","eplan","aero","mecanica"]},
+  {id:"of-sener-aocsjr", empresa:"Sener", puesto:"AOCS/GNC Engineer Junior", tipo:"junior", areas:["Automática y Control","Aeroespacial y Defensa"], fecha:"2026-12-04", lugar:"Tres Cantos", fuente:"LinkedIn", thread:"1a24051fcf235bec", prioridad:2, nota:"Control de actitud de satélites: encaja con control y MATLAB.", req:["grado","ingles","control","matlab","aero"]},
+  {id:"of-emye-test", empresa:"EM&E Group", puesto:"Ingeniero/a Test y Verificación", tipo:"junior", areas:["Electrónica","Aeroespacial y Defensa"], fecha:"2026-12-04", lugar:"Alcalá de Henares", fuente:"LinkedIn", thread:"1a24051fcf235bec", prioridad:2, nota:"En tu ciudad. Ya tienes una candidatura previa con EM&E.", req:["grado","ingles","test","analog","digital","aero"]},
+  {id:"of-trigo-proc", empresa:"TRIGO", puesto:"Ingeniero/a de Procesos Electrónicos", tipo:"junior", areas:["Electrónica","Industrial"], fecha:"2026-12-04", lugar:"Madrid", fuente:"LinkedIn", thread:"1a24051fcf235bec", prioridad:1, req:["grado","ingles","calidad","test","pcb","lean"]},
+  {id:"of-airbus-audio", empresa:"Airbus Defence and Space", puesto:"Telecommunication System Designer for Audio Systems", tipo:"junior", areas:["Electrónica","Aeroespacial y Defensa"], fecha:"2026-12-04", lugar:"Getafe", fuente:"LinkedIn", thread:"1a24051fcf235bec", prioridad:1, nota:"Revisa los años de experiencia pedidos.", req:["grado","ingles","analog","digital","test","aero"]},
+  {id:"of-airbus-sesa", empresa:"Airbus Defence and Space", puesto:"Space Systems Electrical System Architect", tipo:"junior", areas:["Electrónica","Aeroespacial y Defensa"], fecha:"2026-12-04", lugar:"Getafe", fuente:"LinkedIn", thread:"1a24051fcf235bec", prioridad:1, nota:"Revisa los años de experiencia pedidos.", req:["grado","ingles","electrica","analog","potencia","test","aero"]},
+  {id:"of-airbus-a330htp", empresa:"Airbus", puesto:"#Discover I 2027-2028 Production Support A330 HTP Internship", tipo:"beca", areas:["Industrial","Aeroespacial y Defensa"], fecha:"2026-12-04", lugar:"Getafe", fuente:"LinkedIn", thread:"1a24051fcf235bec", prioridad:1, req:["grado","ingles","calidad","lean","aero","equipo"]},
 ];
 
 // Candidaturas enviadas. estado: pendiente | cancelada. Las rechazadas se eliminan (no se guardan).
