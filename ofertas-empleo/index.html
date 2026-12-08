@@ -212,7 +212,7 @@ footer{margin-top:40px;color:var(--muted);font-size:12px}
 <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js"></script>
 <script>
 /* ===================== DATOS (extraídos de Gmail) ===================== */
-const AS_OF = "2026-12-06";
+const AS_OF = "2026-12-08";
 const gm = id => `https://mail.google.com/mail/u/0/#all/${id}`;
 const li = q => `https://www.linkedin.com/jobs/search/?keywords=${encodeURIComponent(q)}&location=Espa%C3%B1a`;
 
@@ -323,6 +323,7 @@ const OFERTAS = [
   {id:"of-airbus-derivelec", empresa:"Airbus Defence and Space", puesto:"Derivatives Electrical Installation Designer", tipo:"junior", areas:["Electrónica","Aeroespacial y Defensa"], fecha:"2026-12-05", lugar:"Getafe", fuente:"LinkedIn", thread:"1a24578578e18635", prioridad:1, nota:"Revisa los años de experiencia pedidos.", req:["grado","ingles","electrica","eplan","mecanica","aero"]},
   {id:"of-acciona-aero", empresa:"ACCIONA", puesto:"Beca Ingeniero/a Aeronáutico", tipo:"beca", areas:["Aeroespacial y Defensa"], fecha:"2026-12-05", lugar:"Madrid", fuente:"LinkedIn", thread:"1a24578578e18635", prioridad:1, req:["grado","ingles","aero","matlab","equipo"]},
   {id:"of-elecnor-aero", empresa:"Grupo Elecnor", puesto:"Prácticas Ingeniería Aeroespacial", tipo:"beca", areas:["Aeroespacial y Defensa"], fecha:"2026-12-05", lugar:"Madrid", fuente:"LinkedIn", thread:"1a24578578e18635", prioridad:1, nota:"Ya tienes una candidatura previa con Elecnor.", req:["grado","ingles","aero","matlab","equipo"]},
+  {id:"of-enertis-elec", empresa:"Enertis Applus+", puesto:"Beca Ingeniería Eléctrica", tipo:"beca", areas:["Energía"], fecha:"2026-12-07", lugar:"Madrid", fuente:"LinkedIn", thread:"1a2507c1c6fcd15f", prioridad:2, req:["grado","ingles","electrica","eplan","energia"]},
 ];
 
 // Candidaturas enviadas. estado: pendiente | cancelada. Las rechazadas se eliminan (no se guardan).
