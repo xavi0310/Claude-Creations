@@ -212,7 +212,7 @@ footer{margin-top:40px;color:var(--muted);font-size:12px}
 <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js"></script>
 <script>
 /* ===================== DATOS (extraídos de Gmail) ===================== */
-const AS_OF = "2026-12-08";
+const AS_OF = "2026-12-09";
 const gm = id => `https://mail.google.com/mail/u/0/#all/${id}`;
 const li = q => `https://www.linkedin.com/jobs/search/?keywords=${encodeURIComponent(q)}&location=Espa%C3%B1a`;
 
@@ -294,7 +294,6 @@ const OFERTAS = [
   {id:"of-airbus-daq", empresa:"Airbus Defence and Space", puesto:"Data Acquisition Systems and Solutions Engineer", tipo:"junior", areas:["Electrónica","Aeroespacial y Defensa"], fecha:"2026-11-27", lugar:"Getafe", fuente:"LinkedIn", thread:"1a21c45766401c57", prioridad:2, nota:"Revisa los años de experiencia pedidos.", req:["grado","ingles","sensores","embedded","test","python","aero"]},
   {id:"of-airbus-eurodrone", empresa:"Airbus Defence and Space", puesto:"Eurodrone Ground Support Equipment Engineer", tipo:"junior", areas:["Aeroespacial y Defensa","Industrial"], fecha:"2026-11-27", lugar:"Getafe", fuente:"LinkedIn", thread:"1a21c45766401c57", prioridad:1, nota:"Revisa los años de experiencia pedidos.", req:["grado","ingles","electrica","test","mecanica","aero"]},
   {id:"of-airbus-radar", empresa:"Airbus Defence and Space", puesto:"Operational Radar Engineer", tipo:"junior", areas:["Electrónica","Aeroespacial y Defensa"], fecha:"2026-11-27", lugar:"Getafe", fuente:"LinkedIn", thread:"1a21c45766401c57", prioridad:2, nota:"Revisa los años de experiencia pedidos.", req:["grado","ingles","rf","dsp","test","aero"]},
-  {id:"of-arq-ind", empresa:"ARQUIMEA", puesto:"Beca en Área de Industrialización", tipo:"beca", areas:["Industrial","Electrónica"], fecha:"2026-11-28", lugar:"Torrejón de Ardoz", fuente:"LinkedIn", thread:"1a2216bd0a14982a", prioridad:2, req:["grado","ingles","lean","calidad","test","pcb"]},
   {id:"of-renault-bat", empresa:"Renault Group", puesto:"Beca – Introducción a la tecnología de baterías y Electrónica de Potencia", tipo:"beca", areas:["Electrónica","Energía"], fecha:"2026-11-28", lugar:"Valladolid", fuente:"LinkedIn", thread:"1a2216bd0a14982a", prioridad:2, nota:"Encaja con tu experiencia en BMS y electrónica de potencia, pero fuera de la zona de Madrid.", req:["grado","ingles","potencia","baterias","analog","simul","test"]},
   {id:"of-repsol-talent", empresa:"Repsol", puesto:"Prácticas Talent Energy 2027 – Primer Semestre", tipo:"beca", areas:["Energía","Industrial"], fecha:"2026-11-28", lugar:"Madrid", fuente:"LinkedIn", thread:"1a2216bd0a14982a", prioridad:2, req:["grado","ingles","energia","electrica","equipo"]},
   {id:"of-airbus-avtest", empresa:"Airbus Defence and Space", puesto:"Avionics & Mission – Integration Test Engineer (Lab/Rig)", tipo:"junior", areas:["Electrónica","Aeroespacial y Defensa"], fecha:"2026-11-28", lugar:"Getafe", fuente:"LinkedIn", thread:"1a2216bd0a14982a", prioridad:2, nota:"Revisa los años de experiencia pedidos.", req:["grado","ingles","test","digital","embedded","aero"]},
@@ -324,10 +323,14 @@ const OFERTAS = [
   {id:"of-acciona-aero", empresa:"ACCIONA", puesto:"Beca Ingeniero/a Aeronáutico", tipo:"beca", areas:["Aeroespacial y Defensa"], fecha:"2026-12-05", lugar:"Madrid", fuente:"LinkedIn", thread:"1a24578578e18635", prioridad:1, req:["grado","ingles","aero","matlab","equipo"]},
   {id:"of-elecnor-aero", empresa:"Grupo Elecnor", puesto:"Prácticas Ingeniería Aeroespacial", tipo:"beca", areas:["Aeroespacial y Defensa"], fecha:"2026-12-05", lugar:"Madrid", fuente:"LinkedIn", thread:"1a24578578e18635", prioridad:1, nota:"Ya tienes una candidatura previa con Elecnor.", req:["grado","ingles","aero","matlab","equipo"]},
   {id:"of-enertis-elec", empresa:"Enertis Applus+", puesto:"Beca Ingeniería Eléctrica", tipo:"beca", areas:["Energía"], fecha:"2026-12-07", lugar:"Madrid", fuente:"LinkedIn", thread:"1a2507c1c6fcd15f", prioridad:2, req:["grado","ingles","electrica","eplan","energia"]},
+  {id:"of-sener-becahw-ad", empresa:"Sener", puesto:"Beca Ingeniería Hardware - Proyectos Aeroespacial & Defensa", tipo:"beca", areas:["Electrónica","Aeroespacial y Defensa"], fecha:"2026-12-08", lugar:"Tres Cantos", fuente:"LinkedIn", thread:"1a255a27d54e976f", prioridad:3, nota:"Beca de hardware en aeroespacial y defensa: encaja con electrónica, KiCad y simulación.", req:["grado","ingles","analog","digital","pcb","test","aero"]},
+  {id:"of-wood-elec", empresa:"Wood", puesto:"Electrical Engineer - Internship", tipo:"beca", areas:["Energía"], fecha:"2026-12-08", lugar:"Madrid", fuente:"LinkedIn", thread:"1a255a27d54e976f", prioridad:2, req:["grado","ingles","electrica","eplan","energia"]},
 ];
 
 // Candidaturas enviadas. estado: pendiente | cancelada. Las rechazadas se eliminan (no se guardan).
 const CANDIDATURAS = [
+  {empresa:"ARQUIMEA", puesto:"Beca en Área de Industrialización", fecha:"2026-12-08", estado:"pendiente", areas:["Industrial","Electrónica"], thread:"1a25798bdf404f02", req:["grado","ingles","lean","calidad","test","pcb"]},
+  {empresa:"Bosch España", puesto:"Estudiante en prácticas - Fabricación de componentes electrónicos para automoción (TEF6)", fecha:"2026-12-08", estado:"pendiente", areas:["Electrónica","Industrial"], thread:"1a257951d90582b8", req:["grado","ingles","pcb","test","lean","calidad"]},
   {empresa:"Accenture", puesto:"BECA Universitaria Ingenieros becarios (R00333142)", fecha:"2026-11-25", estado:"pendiente", areas:["Industrial"], thread:"1a21340fa785a56a", detalle:"Entrevista: ver pestaña Entrevistas", req:["grado","ingles","equipo"]},
   {empresa:"Airbus", puesto:"#XPLORER 2027 – Training Simulators", fecha:"2026-11-09", estado:"pendiente", areas:["Aeroespacial y Defensa","Software"], thread:"1a1c10b01df83309", req:["grado","ingles","c","cpp","matlab","aero"]},
   {empresa:"Airbus", puesto:"#Discover I 2027-2028 Internship", fecha:"2026-11-05", estado:"pendiente", areas:["Aeroespacial y Defensa"], thread:"1a1ac4db3dfaac67", req:["grado","ingles","aero","equipo"]},
