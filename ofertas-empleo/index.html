@@ -212,7 +212,7 @@ footer{margin-top:40px;color:var(--muted);font-size:12px}
 <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js"></script>
 <script>
 /* ===================== DATOS (extraídos de Gmail) ===================== */
-const AS_OF = "2026-12-18";
+const AS_OF = "2026-12-22";
 const gm = id => `https://mail.google.com/mail/u/0/#all/${id}`;
 const li = q => `https://www.linkedin.com/jobs/search/?keywords=${encodeURIComponent(q)}&location=Espa%C3%B1a`;
 
@@ -343,6 +343,8 @@ const OFERTAS = [
 
 // Candidaturas enviadas. estado: pendiente | cancelada. Las rechazadas se eliminan (no se guardan).
 const CANDIDATURAS = [
+  {empresa:"Capgemini Engineering", puesto:"Ingeniero/a de Sistemas Aeronáuticos Junior – Madrid", fecha:"2026-12-21", estado:"pendiente", areas:["Aeroespacial y Defensa"], thread:"1a298b47e2f0d65f", detalle:"Solicitud enviada por LinkedIn", req:["grado","ingles","aero","test","equipo"]},
+  {empresa:"Capgemini Engineering", puesto:"Ingeniero/a de Sistemas Aeronáuticos – Madrid", fecha:"2026-12-21", estado:"pendiente", areas:["Aeroespacial y Defensa"], thread:"1a298b47e2f0d65f", detalle:"Solicitud enviada por LinkedIn", req:["grado","ingles","aero","test","equipo"]},
   {empresa:"Indra Group", puesto:"Candidatura espontánea por email: prácticas", fecha:"2026-12-15", estado:"pendiente", areas:["Aeroespacial y Defensa","Electrónica"], thread:"1a279304e23ce163", detalle:"Enviada a captaciondetalento@indra.es con el CV; sin respuesta aún", req:["grado","ingles","analog","digital","test","aero"]},
   {empresa:"EM&E Group", puesto:"Beca Ingeniería de fabricación (candidatura espontánea por email)", fecha:"2026-12-14", estado:"pendiente", areas:["Electrónica","Aeroespacial y Defensa"], thread:"1a27931e49583639", detalle:"Entrevista aplazada al viernes 18/12 a las 9:30 por Teams (ver pestaña Entrevistas)", req:["grado","ingles","analog","digital","test","aero"]},
   {empresa:"Exceltic", puesto:"Prácticas en Ingeniería FPGA", fecha:"2026-12-13", estado:"pendiente", areas:["Electrónica"], thread:"1a2719dd07f0114c", req:["grado","ingles","fpga","digital","test","embedded"]},
