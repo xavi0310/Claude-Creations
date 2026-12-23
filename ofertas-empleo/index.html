@@ -212,7 +212,7 @@ footer{margin-top:40px;color:var(--muted);font-size:12px}
 <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js"></script>
 <script>
 /* ===================== DATOS (extraídos de Gmail) ===================== */
-const AS_OF = "2026-12-22";
+const AS_OF = "2026-12-23";
 const gm = id => `https://mail.google.com/mail/u/0/#all/${id}`;
 const li = q => `https://www.linkedin.com/jobs/search/?keywords=${encodeURIComponent(q)}&location=Espa%C3%B1a`;
 
@@ -339,6 +339,12 @@ const OFERTAS = [
   {id:"of-airbus-pwp", empresa:"Airbus Defence and Space", puesto:"PwP Control Systems Engineer", tipo:"junior", areas:["Automática y Control","Aeroespacial y Defensa"], fecha:"2026-12-17", lugar:"Getafe", fuente:"LinkedIn", thread:"1a283b28235ea962", prioridad:2, nota:"Sistemas de control: encaja con tu perfil. Revisa los años de experiencia pedidos.", req:["grado","ingles","control","matlab","test","aero"]},
   {id:"of-airbus-perf", empresa:"Airbus Defence and Space", puesto:"Aircraft Performance Engineer", tipo:"junior", areas:["Aeroespacial y Defensa"], fecha:"2026-12-17", lugar:"Getafe", fuente:"LinkedIn", thread:"1a283b28235ea962", prioridad:1, nota:"Revisa los años de experiencia pedidos.", req:["grado","ingles","matlab","python","aero"]},
   {id:"of-airbus-s19me", empresa:"Airbus", puesto:"#Discover I 2027-2028 MANUFACTURING ENGINEERING S19 Internship", tipo:"beca", areas:["Industrial","Aeroespacial y Defensa"], fecha:"2026-12-17", lugar:"Getafe", fuente:"LinkedIn", thread:"1a28344a2b2d054e", prioridad:1, req:["grado","ingles","lean","calidad","aero","equipo"]},
+  {id:"of-capgemini-physai", empresa:"Capgemini Engineering", puesto:"Intern Physical AI - Robótica", tipo:"beca", areas:["Robótica","Software"], fecha:"2026-12-22", lugar:"Cádiz", fuente:"LinkedIn", thread:"1a29dbb8931400ce", prioridad:1, nota:"Fuera de la zona de Madrid.", req:["grado","ingles","robot","ia","python","linux"]},
+  {id:"of-adi-digital", empresa:"Analog Devices", puesto:"Digital Design Engineering Intern", tipo:"beca", areas:["Electrónica"], fecha:"2026-12-22", lugar:"Valencia", fuente:"LinkedIn", thread:"1a29dbb8931400ce", prioridad:2, nota:"Fuera de la zona de Madrid.", req:["grado","ingles","digital","fpga","simul","test"]},
+  {id:"of-gev-alarm", empresa:"GE Vernova", puesto:"Alarm Persistence and Recovery Architecture Internship", tipo:"beca", areas:["Software","Energía"], fecha:"2026-12-22", lugar:"Barcelona", fuente:"LinkedIn", thread:"1a29dbb8931400ce", prioridad:1, nota:"Fuera de la zona de Madrid.", req:["grado","ingles","scada","energia","python","linux"]},
+  {id:"of-hikvision-intr", empresa:"Hikvision Iberia", puesto:"Technical Support Intrusion Systems (Internship)", tipo:"beca", areas:["Electrónica"], fecha:"2026-12-22", lugar:"Madrid", fuente:"LinkedIn", thread:"1a29dbb8931400ce", prioridad:2, req:["grado","ingles","sensores","digital","test"]},
+  {id:"of-bsh-prac-ing", empresa:"BSH Electrodomésticos", puesto:"Prácticas Ingeniería", tipo:"beca", areas:["Industrial"], fecha:"2026-12-22", lugar:"Zaragoza", fuente:"LinkedIn", thread:"1a29d046c6ac16da", prioridad:1, nota:"Fuera de la zona de Madrid.", req:["grado","ingles","lean","calidad","equipo"]},
+  {id:"of-indra-junior", empresa:"Indra Group", puesto:"Programa Junior & Prácticas", tipo:"beca", areas:["Electrónica","Aeroespacial y Defensa"], fecha:"2026-12-22", lugar:"España", fuente:"Indra (talent community)", thread:"1a29d966573cf2eb", prioridad:2, nota:"Programa genérico; Indra tiene sedes cerca de Alcalá.", req:["grado","ingles","digital","embedded","test","equipo"]},
 ];
 
 // Candidaturas enviadas. estado: pendiente | cancelada. Las rechazadas se eliminan (no se guardan).
