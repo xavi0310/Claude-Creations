@@ -212,12 +212,14 @@ footer{margin-top:40px;color:var(--muted);font-size:12px}
 <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js"></script>
 <script>
 /* ===================== DATOS (extraídos de Gmail) ===================== */
-const AS_OF = "2026-12-29";
+const AS_OF = "2026-12-30";
 const gm = id => `https://mail.google.com/mail/u/0/#all/${id}`;
 const li = q => `https://www.linkedin.com/jobs/search/?keywords=${encodeURIComponent(q)}&location=Espa%C3%B1a`;
 
 // Ofertas recibidas a las que aún NO has aplicado
 const OFERTAS = [
+  {id:"of-arq-rfint", empresa:"ARQUIMEA", puesto:"RF & Communications Internship", tipo:"beca", areas:["Electrónica","Aeroespacial y Defensa"], fecha:"2026-12-29", lugar:"Madrid (Serrano Galvache) · Híbrido", fuente:"ARQUIMEA (vacantes para tu perfil)", thread:"1a2c43a3d0865ee8", prioridad:3, req:["grado","ingles","rf","analog","simul","test"]},
+  {id:"of-arq-microint", empresa:"ARQUIMEA", puesto:"Microelectronics Internship", tipo:"beca", areas:["Electrónica","Aeroespacial y Defensa"], fecha:"2026-12-29", lugar:"Madrid / Torrejón de Ardoz", fuente:"ARQUIMEA (vacantes para tu perfil)", thread:"1a2c43a3d0865ee8", prioridad:3, req:["grado","ingles","analog","digital","simul","pcb"]},
   {id:"of-thales", empresa:"Thales", puesto:"Beca / Internship Young Talent Program 2026-2027", tipo:"beca", areas:["Electrónica","Aeroespacial y Defensa"], fecha:"2026-11-10", lugar:"Madrid", fuente:"LinkedIn", thread:"1a1c57075f959dd0", prioridad:3, req:["grado","ingles","analog","digital","embedded","test","aero"]},
   {id:"of-rwe", empresa:"RWE Renewables Iberia", puesto:"Internship Control Centre Operations", tipo:"beca", areas:["Automática y Control","Energía"], fecha:"2026-11-10", lugar:"Madrid", fuente:"LinkedIn", thread:"1a1c4b95b18bf71d", prioridad:3, req:["grado","ingles","control","scada","electrica","energia"]},
   {id:"of-implemental", empresa:"Implemental Systems", puesto:"Beca de Mecatrónica y Robótica (Hardware)", tipo:"beca", areas:["Robótica","Electrónica"], fecha:"2026-11-05", lugar:"Madrid", fuente:"LinkedIn (aparece en 3 alertas)", thread:"1a1abb0a57890563", prioridad:3, nota:"Integración y puesta en marcha de un robot: encaja muy bien con tu perfil de robótica.", req:["grado","robot","embedded","sensores","pcb","c","mecanica"]},
