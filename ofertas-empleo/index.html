@@ -212,7 +212,7 @@ footer{margin-top:40px;color:var(--muted);font-size:12px}
 <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js"></script>
 <script>
 /* ===================== DATOS (extraídos de Gmail) ===================== */
-const AS_OF = "2026-12-30";
+const AS_OF = "2026-12-31";
 const gm = id => `https://mail.google.com/mail/u/0/#all/${id}`;
 const li = q => `https://www.linkedin.com/jobs/search/?keywords=${encodeURIComponent(q)}&location=Espa%C3%B1a`;
 
@@ -328,6 +328,8 @@ const OFERTAS = [
   {id:"of-enertis-elec", empresa:"Enertis Applus+", puesto:"Beca Ingeniería Eléctrica", tipo:"beca", areas:["Energía"], fecha:"2026-12-07", lugar:"Madrid", fuente:"LinkedIn", thread:"1a2507c1c6fcd15f", prioridad:2, req:["grado","ingles","electrica","eplan","energia"]},
   {id:"of-wood-elec", empresa:"Wood", puesto:"Electrical Engineer - Internship", tipo:"beca", areas:["Energía"], fecha:"2026-12-08", lugar:"Madrid", fuente:"LinkedIn", thread:"1a255a27d54e976f", prioridad:2, req:["grado","ingles","electrica","eplan","energia"]},
   {id:"of-orbital-hw", empresa:"Orbital Critical Systems", puesto:"Beca Hardware - Getafe", tipo:"beca", areas:["Electrónica","Aeroespacial y Defensa"], fecha:"2026-12-10", lugar:"Getafe", fuente:"LinkedIn", thread:"1a25fef3339e1b2c", prioridad:3, req:["grado","ingles","analog","digital","pcb","test","embedded","aero"]},
+  {id:"of-emye-hw", empresa:"EM&E Group", puesto:"Ingeniero/a de Hardware", tipo:"junior", areas:["Electrónica","Aeroespacial y Defensa"], fecha:"2026-12-30", lugar:"Alcalá de Henares", fuente:"LinkedIn", thread:"1a2c6374e64abd7c", prioridad:3, nota:"En tu ciudad. Ya tienes candidaturas con EM&E; revisa los años de experiencia pedidos.", req:["grado","ingles","analog","digital","pcb","simul","test"]},
+  {id:"of-emye-fw", empresa:"EM&E Group", puesto:"Ingeniero/a de Firmware Embebido - Sistemas de Defensa", tipo:"junior", areas:["Electrónica","Software","Aeroespacial y Defensa"], fecha:"2026-12-30", lugar:"Alcalá de Henares", fuente:"LinkedIn", thread:"1a2c6374e64abd7c", prioridad:3, nota:"En tu ciudad. Revisa los años de experiencia pedidos.", req:["grado","ingles","embedded","c","digital","test"]},
   {id:"of-emye-ee", empresa:"EM&E Group", puesto:"Ingeniero electrónico | DEFENSA", tipo:"junior", areas:["Electrónica","Aeroespacial y Defensa"], fecha:"2026-12-10", lugar:"Alcalá de Henares", fuente:"LinkedIn", thread:"1a25f432335d64c0", prioridad:3, nota:"En tu ciudad. Ya tienes una candidatura previa con EM&E. Revisa los años de experiencia pedidos.", req:["grado","ingles","analog","digital","pcb","test","aero"]},
   {id:"of-ct-auto", empresa:"The CT Engineering Group", puesto:"Ingeniero/a de Automatización", tipo:"junior", areas:["Automática y Control","Industrial"], fecha:"2026-12-10", lugar:"Leganés", fuente:"LinkedIn", thread:"1a25f432335d64c0", prioridad:2, nota:"Revisa los años de experiencia pedidos.", req:["grado","ingles","plc","control","scada","electrica"]},
   {id:"of-airbus-htp", empresa:"Airbus", puesto:"#Discover I 2027-2028 MANUFACTURING ENGINEERING HTP Internship", tipo:"beca", areas:["Industrial","Aeroespacial y Defensa"], fecha:"2026-12-10", lugar:"Getafe", fuente:"LinkedIn", thread:"1a25f432335d64c0", prioridad:1, req:["grado","ingles","lean","calidad","aero","equipo"]},
@@ -365,7 +367,7 @@ const OFERTAS = [
 
 // Candidaturas enviadas. estado: pendiente | cancelada. Las rechazadas se eliminan (no se guardan).
 const CANDIDATURAS = [
-  {empresa:"Capgemini Engineering", puesto:"Ingeniero/a de Sistemas Aeronáuticos Junior – Madrid", fecha:"2026-12-21", estado:"pendiente", areas:["Aeroespacial y Defensa"], thread:"1a298b47e2f0d65f", detalle:"Solicitud enviada por LinkedIn", req:["grado","ingles","aero","test","equipo"]},
+  {empresa:"Capgemini Engineering", puesto:"Ingeniero/a de Sistemas Aeronáuticos Junior – Madrid", fecha:"2026-12-21", estado:"pendiente", areas:["Aeroespacial y Defensa"], thread:"1a298b47e2f0d65f", detalle:"Solicitud enviada por LinkedIn · Capgemini ha visto tu solicitud (30/12)", req:["grado","ingles","aero","test","equipo"]},
   {empresa:"Capgemini Engineering", puesto:"Ingeniero/a de Sistemas Aeronáuticos – Madrid", fecha:"2026-12-21", estado:"pendiente", areas:["Aeroespacial y Defensa"], thread:"1a298b47e2f0d65f", detalle:"Solicitud enviada por LinkedIn", req:["grado","ingles","aero","test","equipo"]},
   {empresa:"Indra Group", puesto:"Candidatura espontánea por email: prácticas", fecha:"2026-12-15", estado:"pendiente", areas:["Aeroespacial y Defensa","Electrónica"], thread:"1a279304e23ce163", detalle:"Enviada a captaciondetalento@indra.es con el CV; sin respuesta aún", req:["grado","ingles","analog","digital","test","aero"]},
   {empresa:"EM&E Group", puesto:"Beca Ingeniería de fabricación (candidatura espontánea por email)", fecha:"2026-12-14", estado:"pendiente", areas:["Electrónica","Aeroespacial y Defensa"], thread:"1a27931e49583639", detalle:"¡Beca conseguida! Incorporación el 26/01/2027; alta y documentación enviadas el 23/12 (anexo con la universidad se firma el primer día). Entrevista: ver pestaña Entrevistas", req:["grado","ingles","analog","digital","test","aero"]},
